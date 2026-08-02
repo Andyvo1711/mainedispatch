@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #161c1d;
+  --deep-pine: #1d302b;
+  --pine: #30483f;
+  --atlantic: #385865;
+  --atlantic-dark: #263f49;
+  --fog: #c8d0cf;
+  --fog-light: #e4e7e3;
+  --salt: #f1efe8;
+  --paper: #faf9f5;
+  --granite: #9b9d98;
+  --signal-red: #ad4b3f;
+  --dock-yellow: #d2a150;
+  --muted: #6e7775;
+  --line: #d2d0c8;
+  --white: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--line);
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--signal-red);
+  outline-offset: 2px;
+}
+
+.article-body {
+  line-height: 1.75;
+}
+
+.article-body p {
+  margin-top: 1.35rem;
+  margin-bottom: 1.35rem;
+}
+
+.article-body h2 {
+  font-family: var(--font-literata);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--deep-pine);
+}
+
+.article-body h3 {
+  font-family: var(--font-literata);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.85rem;
+  color: var(--deep-pine);
+}
+
+.article-body ul,
+.article-body ol {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+
+.article-body li {
+  margin-bottom: 0.5rem;
+}
+
+.article-body ul {
+  list-style-type: disc;
+}
+
+.article-body ol {
+  list-style-type: decimal;
+}
+
+.article-body blockquote {
+  border-left: 3px solid var(--signal-red);
+  padding-left: 1.25rem;
+  margin: 2rem 0;
+  font-family: var(--font-literata);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--deep-pine);
+}
+
+.article-body a {
+  color: var(--atlantic-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.article-body img {
+  width: 100%;
+  height: auto;
+  margin: 2rem 0;
+}
+
+.article-body strong {
+  color: var(--ink);
+}

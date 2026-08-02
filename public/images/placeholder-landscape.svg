@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c8d0cf" />
+      <stop offset="100%" stop-color="#e4e7e3" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)" />
+  <rect y="520" width="1200" height="280" fill="#30483f" opacity="0.85" />
+  <polygon points="0,560 180,420 340,560" fill="#1d302b" opacity="0.9" />
+  <polygon points="260,560 460,380 660,560" fill="#1d302b" opacity="0.75" />
+  <polygon points="600,560 820,440 1040,560" fill="#1d302b" opacity="0.6" />
+  <rect y="600" width="1200" height="200" fill="#385865" opacity="0.5" />
+  <text x="50%" y="92%" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#9b9d98">
+    MAINE DISPATCH
+  </text>
+</svg>
