@@ -3,7 +3,7 @@ export function getSiteUrl(): string {
   if (url && typeof url === "string" && url.trim()) {
     return url.trim().replace(/\/$/, "");
   }
-  return "http://localhost:3000";
+  return "https://www.mainedispatch.cloud";
 }
 
 export function absoluteUrl(pathname: string): string {
