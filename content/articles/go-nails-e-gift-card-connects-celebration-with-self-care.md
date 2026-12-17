@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-connects-celebration-with-self-care"
 excerpt: "Celebration and self-care meet in a beauty gift for people who are difficult to buy for."
 category: "business"
 date: "2026-12-17"
-image: "/images/go-nails-e-gift-card-b2c.jpg"
+image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
 tags: []
