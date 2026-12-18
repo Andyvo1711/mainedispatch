@@ -8,7 +8,7 @@ category: "sports"
 location: "portland"
 region: "greater-portland"
 image: "/images/news/marsha-lycan-named-head-coach-of-maine-s-new-women-s-pro-soccer-team-the-maine-wildness.jpg"
-imageCaption: "Photo: Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)"
+imageCaption: "Photo: Quintin Soloviev / Wikimedia Commons (CC BY 4.0)"
 featured: false
 breaking: false
 tags:
