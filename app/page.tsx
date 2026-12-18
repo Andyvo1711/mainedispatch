@@ -9,6 +9,9 @@ import {
 import { getCategoryName } from "@/lib/categories";
 import type { Article } from "@/types/article";
 
+// Slug of the story pinned to the top of the home page as the hero.
+const PINNED_SLUG = "aroostook-lakes-water-quality-monitoring";
+
 const SECTIONS: { slug: string; extra?: string[] }[] = [
   { slug: "maine" },
   { slug: "politics" },
@@ -32,7 +35,7 @@ export default function HomePage() {
     return list;
   };
 
-  const lead = all[0];
+  const lead = all.find((a) => a.slug === PINNED_SLUG) ?? all[0];
   if (lead) used.add(lead.slug);
   const teasers = claim(fresh(all).slice(0, 3));
   const features = claim(fresh(all).slice(0, 2));
