@@ -33,15 +33,15 @@ export default function MobileMenu({ open, onClose, navItems }: MobileMenuProps)
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 z-50" role="dialog" aria-modal="true">
       <div
         className="absolute inset-0 bg-ink/40"
         onClick={onClose}
         aria-hidden="true"
       />
-      <div className="absolute right-0 top-0 h-full w-full max-w-sm bg-paper border-l border-line overflow-y-auto">
+      <div className="absolute left-0 top-0 h-full w-full max-w-sm bg-white border-r border-line overflow-y-auto">
         <div className="flex items-center justify-between px-5 py-5 border-b border-line">
-          <span className="font-serif font-semibold text-lg">MAINE DISPATCH</span>
+          <span className="font-display text-xl tracking-wide">MAINE DISPATCH</span>
           <button
             type="button"
             aria-label="Close menu"

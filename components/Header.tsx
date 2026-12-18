@@ -3,10 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Search, Menu, ChevronDown } from "lucide-react";
+import { Search, Menu } from "lucide-react";
 import MobileMenu from "@/components/MobileMenu";
 import SearchModal from "@/components/SearchModal";
-import { REGIONS } from "@/lib/regions";
 
 const NAV_ITEMS = [
   { label: "Maine", href: "/category/maine" },
@@ -27,61 +26,65 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [regionsOpen, setRegionsOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   return (
-    <header
-      className={`sticky top-0 z-40 bg-paper border-b border-line transition-shadow ${
-        scrolled ? "shadow-sm" : ""
-      }`}
-    >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 bg-white border-b border-line/70">
+      <div className="relative mx-auto max-w-[1400px] px-4 sm:px-8">
         <div
-          className={`flex items-center justify-between transition-all ${
-            scrolled ? "py-3" : "py-5"
+          className={`grid grid-cols-3 items-center transition-all duration-200 ${
+            scrolled ? "h-14" : "h-16 sm:h-20"
           }`}
         >
-          <Link href="/" className="flex flex-col leading-none group">
-            <span className="font-serif font-semibold tracking-tight text-ink text-xl sm:text-2xl">
-              MAINE DISPATCH
-            </span>
-            {!scrolled && (
-              <span className="hidden sm:block font-mono text-[10px] tracking-widest text-muted mt-1 uppercase">
-                Reporting from the Edge of New England
-              </span>
-            )}
+          <button
+            type="button"
+            aria-label="Open menu"
+            aria-expanded={mobileOpen}
+            onClick={() => setMobileOpen(true)}
+            className="flex items-center gap-2 justify-self-start text-[11px] font-semibold uppercase tracking-[0.18em] text-ink hover:opacity-60 transition-opacity"
+          >
+            <Menu size={20} strokeWidth={1.5} />
+            <span className="hidden sm:inline">Menu</span>
+          </button>
+
+          <Link
+            href="/"
+            className={`justify-self-center font-display text-ink leading-none tracking-[0.04em] whitespace-nowrap transition-all duration-200 ${
+              scrolled ? "text-xl sm:text-2xl" : "text-2xl sm:text-4xl"
+            }`}
+          >
+            MAINE DISPATCH
           </Link>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-5 justify-self-end text-[11px] font-semibold uppercase tracking-[0.18em]">
+            <Link
+              href="/archive"
+              className="hidden sm:inline text-ink hover:opacity-60 transition-opacity"
+            >
+              All Stories
+            </Link>
             <button
               type="button"
               aria-label="Open search"
               onClick={() => setSearchOpen(true)}
-              className="p-2 text-ink hover:text-signal-red transition-colors"
+              className="text-ink hover:opacity-60 transition-opacity"
             >
-              <Search size={20} strokeWidth={1.5} />
-            </button>
-            <button
-              type="button"
-              aria-label="Open menu"
-              aria-expanded={mobileOpen}
-              onClick={() => setMobileOpen(true)}
-              className="p-2 text-ink hover:text-signal-red transition-colors lg:hidden"
-            >
-              <Menu size={22} strokeWidth={1.5} />
+              <Search size={19} strokeWidth={1.5} />
             </button>
           </div>
         </div>
 
         <nav
           aria-label="Primary"
-          className="hidden lg:flex items-center gap-5 border-t border-line py-2.5 text-[13px] font-medium tracking-wide"
+          className={`hidden xl:flex items-center justify-center gap-7 whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.16em] overflow-hidden transition-all duration-200 ${
+            scrolled ? "max-h-0 opacity-0" : "max-h-12 pb-4 opacity-100"
+          }`}
         >
           {NAV_ITEMS.map((item) => {
             const active = pathname?.startsWith(item.href);
@@ -89,48 +92,14 @@ export default function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative pb-1.5 transition-colors hover:text-signal-red ${
-                  active ? "text-ink" : "text-ink/80"
+                className={`transition-opacity hover:opacity-60 ${
+                  active ? "text-ink underline underline-offset-[6px] decoration-1" : "text-ink/80"
                 }`}
               >
                 {item.label}
-                {active && (
-                  <span className="absolute -bottom-[1px] left-0 right-0 h-[2px] bg-signal-red" />
-                )}
               </Link>
             );
           })}
-
-          <div
-            className="relative"
-            onMouseEnter={() => setRegionsOpen(true)}
-            onMouseLeave={() => setRegionsOpen(false)}
-          >
-            <button
-              type="button"
-              className="flex items-center gap-1 pb-1.5 text-ink/80 hover:text-signal-red transition-colors"
-              aria-expanded={regionsOpen}
-              aria-haspopup="true"
-              onClick={() => setRegionsOpen((v) => !v)}
-            >
-              Regions
-              <ChevronDown size={14} strokeWidth={1.5} />
-            </button>
-            {regionsOpen && (
-              <div className="absolute left-0 top-full w-64 border border-line bg-paper shadow-md py-2 grid grid-cols-1">
-                {REGIONS.map((region) => (
-                  <Link
-                    key={region.slug}
-                    href={`/local/${region.slug}`}
-                    className="px-4 py-1.5 text-ink/80 hover:bg-fog-light hover:text-signal-red transition-colors text-[13px]"
-                    onClick={() => setRegionsOpen(false)}
-                  >
-                    {region.name}
-                  </Link>
-                ))}
-              </div>
-            )}
-          </div>
         </nav>
       </div>
 

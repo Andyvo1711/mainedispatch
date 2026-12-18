@@ -66,3 +66,11 @@ export function getTodayDispatchLine(): { day: string; date: string } {
     .toUpperCase();
   return { day: day.toUpperCase(), date };
 }
+
+export function formatDotDate(value: unknown): string {
+  const parsed = safeParseDate(value);
+  if (!parsed) return DATE_FALLBACK;
+  const m = String(parsed.getUTCMonth() + 1).padStart(2, "0");
+  const d = String(parsed.getUTCDate()).padStart(2, "0");
+  return `${m}.${d}.${parsed.getUTCFullYear()}`;
+}

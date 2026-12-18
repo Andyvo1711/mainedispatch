@@ -16,13 +16,13 @@ export default function Newsletter() {
     <section aria-labelledby="newsletter-heading" className="bg-paper">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4">
         <div className="grid grid-cols-1 lg:grid-cols-5 border border-line">
-          <div className="lg:col-span-2 bg-deep-pine text-fog px-8 py-10 flex flex-col justify-center">
+          <div className="lg:col-span-2 bg-ink text-fog px-8 py-10 flex flex-col justify-center">
             <span className="font-mono text-[11px] uppercase tracking-widest text-fog/60">
               Edition 001 — Statewide
             </span>
             <h2
               id="newsletter-heading"
-              className="font-serif text-2xl sm:text-3xl text-white mt-3"
+              className="font-display text-2xl sm:text-3xl text-white mt-3"
             >
               The First Dispatch
             </h2>

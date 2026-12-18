@@ -25,6 +25,7 @@ const config: Config = {
         line: "#d2d0c8",
       },
       fontFamily: {
+        display: ["var(--font-display)", "Didot", "Georgia", "serif"],
         serif: ["var(--font-literata)", "Georgia", "serif"],
         sans: ["var(--font-manrope)", "system-ui", "sans-serif"],
         mono: ["var(--font-plex-mono)", "monospace"],

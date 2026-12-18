@@ -21,11 +21,11 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-deep-pine text-fog">
+    <footer className="bg-ink text-white/80">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <span className="font-serif text-xl font-semibold text-white">
+            <span className="font-display text-2xl tracking-[0.04em] text-white">
               MAINE DISPATCH
             </span>
             <p className="mt-3 text-sm text-fog/80 max-w-xs">
@@ -62,7 +62,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-mono text-[11px] uppercase tracking-widest text-fog/60 mb-4">
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/50 mb-4">
               Sections
             </h3>
             <ul className="flex flex-col gap-2.5 text-sm">
@@ -84,7 +84,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-mono text-[11px] uppercase tracking-widest text-fog/60 mb-4">
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/50 mb-4">
               Regions
             </h3>
             <ul className="flex flex-col gap-2.5 text-sm">
@@ -102,7 +102,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-mono text-[11px] uppercase tracking-widest text-fog/60 mb-4">
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/50 mb-4">
               Newsroom
             </h3>
             <ul className="flex flex-col gap-2.5 text-sm">
@@ -145,7 +145,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-pine/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-fog/60">
+        <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-fog/60">
           <span>&copy; {year} Maine Dispatch. All rights reserved.</span>
           <span className="font-mono">44°N — STATEWIDE EDITION</span>
         </div>

@@ -1,14 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { ArticleSummary } from "@/types/article";
-import { formatShortDate } from "@/lib/dates";
+import { formatDotDate } from "@/lib/dates";
 import { safeImage, FALLBACK_PORTRAIT } from "@/lib/images";
 import { getCategoryName } from "@/lib/categories";
 import { getLocationName } from "@/lib/locations";
 
 interface ArticleCardProps {
   article: ArticleSummary;
-  variant?: "horizontal" | "vertical" | "portrait" | "row" | "minimal";
+  variant?: "thumb" | "horizontal" | "vertical" | "portrait" | "row" | "minimal";
   showCategory?: boolean;
   showExcerpt?: boolean;
   imageSizes?: string;
@@ -22,6 +22,27 @@ export default function ArticleCard({
   imageSizes = "(max-width: 768px) 100vw, 400px",
 }: ArticleCardProps) {
   const locationLabel = article.location ? getLocationName(article.location) : null;
+
+  if (variant === "thumb") {
+    return (
+      <Link href={`/article/${article.slug}`} className="group flex gap-4 items-start">
+        <div className="relative w-24 h-24 shrink-0 overflow-hidden bg-fog-light">
+          <Image src={safeImage(article.image)} alt="" fill sizes="96px" className="object-cover" />
+        </div>
+        <div className="min-w-0">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+            {getCategoryName(article.category)}
+          </span>
+          <h3 className="font-sans font-semibold text-[15px] leading-snug text-ink group-hover:opacity-60 transition-opacity mt-1.5 line-clamp-3">
+            {article.title}
+          </h3>
+          <span className="block text-xs text-muted mt-1.5">
+            {formatDotDate(article.date)} by {article.author}
+          </span>
+        </div>
+      </Link>
+    );
+  }
 
   if (variant === "row") {
     return (
@@ -40,12 +61,12 @@ export default function ArticleCard({
         </div>
         <div className="flex flex-col justify-center min-w-0">
           {showCategory && (
-            <span className="font-mono text-[10px] uppercase tracking-widest text-signal-red mb-1">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink mb-1">
               {getCategoryName(article.category)}
               {locationLabel ? ` / ${locationLabel}` : ""}
             </span>
           )}
-          <h3 className="font-serif text-base sm:text-lg leading-snug text-ink group-hover:text-signal-red transition-colors">
+          <h3 className="font-sans font-semibold text-base sm:text-lg leading-snug text-ink group-hover:opacity-60 transition-opacity">
             {article.title}
           </h3>
         </div>
@@ -57,11 +78,11 @@ export default function ArticleCard({
     return (
       <Link href={`/article/${article.slug}`} className="group block py-3 border-b border-line/70 last:border-0">
         {showCategory && (
-          <span className="font-mono text-[10px] uppercase tracking-widest text-signal-red">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
             {getCategoryName(article.category)}
           </span>
         )}
-        <h3 className="font-serif text-[15px] leading-snug text-ink group-hover:text-signal-red transition-colors mt-1">
+        <h3 className="font-sans font-semibold text-[15px] leading-snug text-ink group-hover:opacity-60 transition-opacity mt-1">
           {article.title}
         </h3>
       </Link>
@@ -82,12 +103,12 @@ export default function ArticleCard({
         </div>
         <div className="mt-3">
           {showCategory && (
-            <span className="font-mono text-[10px] uppercase tracking-widest text-signal-red">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
               {getCategoryName(article.category)}
               {locationLabel ? ` / ${locationLabel}` : ""}
             </span>
           )}
-          <h3 className="font-serif text-lg leading-snug text-ink group-hover:text-signal-red transition-colors mt-1.5">
+          <h3 className="font-sans font-semibold text-lg leading-snug text-ink group-hover:opacity-60 transition-opacity mt-1.5">
             {article.title}
           </h3>
         </div>
@@ -109,12 +130,12 @@ export default function ArticleCard({
         </div>
         <div>
           {showCategory && (
-            <span className="font-mono text-[10px] uppercase tracking-widest text-signal-red">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
               {getCategoryName(article.category)}
               {locationLabel ? ` / ${locationLabel}` : ""}
             </span>
           )}
-          <h3 className="font-serif text-xl leading-snug text-ink group-hover:text-signal-red transition-colors mt-2">
+          <h3 className="font-sans font-semibold text-xl leading-snug text-ink group-hover:opacity-60 transition-opacity mt-2">
             {article.title}
           </h3>
           {showExcerpt && (
@@ -140,12 +161,12 @@ export default function ArticleCard({
       </div>
       <div className="mt-3">
         {showCategory && (
-          <span className="font-mono text-[10px] uppercase tracking-widest text-signal-red">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
             {getCategoryName(article.category)}
             {locationLabel ? ` / ${locationLabel}` : ""}
           </span>
         )}
-        <h3 className="font-serif text-lg leading-snug text-ink group-hover:text-signal-red transition-colors mt-1.5">
+        <h3 className="font-sans font-semibold text-lg leading-snug text-ink group-hover:opacity-60 transition-opacity mt-1.5">
           {article.title}
         </h3>
         {showExcerpt && (
@@ -153,8 +174,8 @@ export default function ArticleCard({
             {article.excerpt}
           </p>
         )}
-        <span className="block font-mono text-[11px] text-granite mt-2">
-          {formatShortDate(article.date)}
+        <span className="block text-xs text-muted mt-2">
+          {formatDotDate(article.date)} by {article.author}
         </span>
       </div>
     </Link>

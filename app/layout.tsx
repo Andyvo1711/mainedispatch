@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Literata, Manrope, IBM_Plex_Mono } from "next/font/google";
+import { Literata, Manrope, IBM_Plex_Mono, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -15,6 +15,13 @@ const literata = Literata({
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-manrope",
+  display: "swap",
+});
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-display",
   display: "swap",
 });
 
@@ -43,7 +50,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${literata.variable} ${manrope.variable} ${plexMono.variable} font-sans bg-paper text-ink antialiased`}
+        className={`${literata.variable} ${manrope.variable} ${plexMono.variable} ${playfair.variable} font-sans bg-white text-ink antialiased`}
       >
         <script
           type="application/ld+json"
