@@ -8,7 +8,7 @@ category: "travel"
 location: "bar-harbor"
 region: "acadia"
 image: "/images/news/acadia-could-see-more-changes-under-a-plan-to-restructure-the-national-park-service.jpg"
-imageCaption: "Photo: NPS Photo / Wikimedia Commons (Public domain)"
+imageCaption: "Jordan Pond in Acadia National Park. Photo: Plh1234us / Wikimedia Commons (CC BY-SA 3.0)"
 featured: false
 breaking: false
 tags:

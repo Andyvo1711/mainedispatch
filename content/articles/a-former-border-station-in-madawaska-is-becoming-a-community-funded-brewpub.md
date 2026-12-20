@@ -8,7 +8,9 @@ category: "food-culture"
 location: "madawaska"
 region: "aroostook-county"
 image: "/images/news/a-former-border-station-in-madawaska-is-becoming-a-community-funded-brewpub.jpg"
-imageCaption: "Photo: P199 / Wikimedia Commons (CC BY-SA 3.0)"
+
+Wbaron at En / Wikimedia Commons (Public domain)"
+imageCaption: "The former Madawaska border station. Photo: U.S. General Services Administration / Wikimedia Commons (Public domain)"
 featured: false
 breaking: false
 tags:

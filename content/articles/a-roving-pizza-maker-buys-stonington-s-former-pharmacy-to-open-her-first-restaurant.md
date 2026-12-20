@@ -8,7 +8,7 @@ category: "food-culture"
 location: "ellsworth"
 region: "downeast"
 image: "/images/news/a-roving-pizza-maker-buys-stonington-s-former-pharmacy-to-open-her-first-restaurant.jpg"
-imageCaption: "Photo: Billy Hathorn / Wikimedia Commons (CC BY 3.0)"
+imageCaption: "Stonington harbor. Photo: ALAN SCHMIERER / Wikimedia Commons (CC0)"
 featured: false
 breaking: false
 tags:
