@@ -7,7 +7,7 @@ author: "Maine Dispatch Staff"
 category: "beauty-wellness"
 region: "statewide"
 image: "/images/news/diabetes-awareness-month-why-early-action-and-connected-care-matter-in-maine.jpg"
-imageCaption: "Photo: Maseltov / Wikimedia Commons (CC BY-SA 2.0 de)"
+imageCaption: "A glucometer used to check blood sugar. Photo: Mikhail Nilov / Pexels"
 featured: false
 breaking: false
 tags:
