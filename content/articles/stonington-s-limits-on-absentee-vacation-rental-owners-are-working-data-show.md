@@ -8,7 +8,7 @@ category: "coast"
 location: "ellsworth"
 region: "downeast"
 image: "/images/news/stonington-s-limits-on-absentee-vacation-rental-owners-are-working-data-show.jpg"
-imageCaption: "Photo: Captain Albert E. Theberge, NOAA Corps (ret.). / Wikimedia Commons (Public domain)"
+imageCaption: "Lobster Haven, Stonington. Photo: Chris Ford / Flickr (CC BY 2.0), via Good News Network"
 featured: false
 breaking: false
 tags:
