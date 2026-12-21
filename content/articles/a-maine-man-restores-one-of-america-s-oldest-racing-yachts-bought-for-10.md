@@ -8,7 +8,7 @@ category: "coast"
 location: "bar-harbor"
 region: "downeast"
 image: "/images/news/a-maine-man-restores-one-of-america-s-oldest-racing-yachts-bought-for-10.jpg"
-imageCaption: "Photo: Fitz Henry Lane / Wikimedia Commons (Public domain)"
+imageCaption: "Tom Hollyday with the 1888 racing yacht Elf. Photo: Elizabeth Walztoni / BDN"
 featured: false
 breaking: false
 tags:
