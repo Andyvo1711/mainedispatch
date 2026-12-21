@@ -8,7 +8,7 @@ category: "beauty-wellness"
 location: "bangor"
 region: "maine-highlands"
 image: "/images/news/penobscot-county-becomes-first-in-u-s-to-fight-an-hiv-outbreak-with-long-acting-prep-shots.jpg"
-imageCaption: "Photo: spurekar / Wikimedia Commons (CC BY 2.0)"
+imageCaption: "Photo illustration: Getty Images / Them, via Advocate.com"
 featured: false
 breaking: false
 tags:
