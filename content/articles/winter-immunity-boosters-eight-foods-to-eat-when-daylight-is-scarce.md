@@ -7,7 +7,7 @@ author: "Maine Dispatch Staff"
 category: "beauty-wellness"
 region: "statewide"
 image: "/images/news/winter-immunity-boosters-eight-foods-to-eat-when-daylight-is-scarce.jpg"
-imageCaption: "Photo: Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)"
+imageCaption: "Oatmeal with blueberries, banana and walnuts, with oranges and juice. Photo: Cup of Couple / Pexels"
 featured: false
 breaking: false
 tags:
