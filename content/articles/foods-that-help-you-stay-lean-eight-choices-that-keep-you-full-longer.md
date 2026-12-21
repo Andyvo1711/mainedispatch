@@ -7,7 +7,7 @@ author: "Maine Dispatch Staff"
 category: "beauty-wellness"
 region: "statewide"
 image: "/images/news/foods-that-help-you-stay-lean-eight-choices-that-keep-you-full-longer.jpg"
-imageCaption: "Photo: Zeynel Cebeci / Wikimedia Commons (CC BY-SA 4.0)"
+imageCaption: "Walnuts, almonds, hazelnuts and peanuts. Photo: İdil Ceren Çelikler / Pexels"
 featured: false
 breaking: false
 tags:
