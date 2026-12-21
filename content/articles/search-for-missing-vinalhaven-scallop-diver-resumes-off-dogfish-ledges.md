@@ -8,7 +8,7 @@ category: "coast"
 location: "rockland"
 region: "midcoast"
 image: "/images/news/search-for-missing-vinalhaven-scallop-diver-resumes-off-dogfish-ledges.jpg"
-imageCaption: "Photo: Richard from USA / Wikimedia Commons (CC BY 2.0)"
+imageCaption: "Aerial view of the search area near Dogfish Ledges, west of Vinalhaven. Photo: Steve Ingram / Maine Marine Patrol, via Bangor Daily News"
 featured: false
 breaking: false
 tags:
