@@ -7,7 +7,7 @@ author: "Maine Dispatch Staff"
 category: "beauty-wellness"
 region: "statewide"
 image: "/images/news/hydration-and-dry-winter-skin-foods-and-habits-that-keep-moisture-in.jpg"
-imageCaption: "Photo: Scientif38 / Wikimedia Commons (CC BY-SA 3.0)"
+imageCaption: "Citrus fruits and pomegranates. Photo: Dmitriy CauseLove / Pexels"
 featured: false
 breaking: false
 tags:
