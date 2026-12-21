@@ -40,7 +40,7 @@ export default async function CategoryPage({ params, searchParams }: CategoryPag
 
   const page = parsePageParam(pageParam);
   const articles = getArticlesByCategory(category.slug);
-  const result = paginate(articles, page, 12);
+  const result = paginate(articles, page, 5);
   const theme = getCategoryTheme(category.slug);
 
   const featured = page === 1 ? result.items[0] : null;
