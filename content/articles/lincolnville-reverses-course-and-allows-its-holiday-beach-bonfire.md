@@ -8,7 +8,7 @@ category: "communities"
 location: "camden"
 region: "midcoast"
 image: "/images/news/lincolnville-reverses-course-and-allows-its-holiday-beach-bonfire.jpg"
-imageCaption: "Photo: User:Dshzzzt / Wikimedia Commons (Public domain)"
+imageCaption: "Camden Harbor, just south of Lincolnville. Photo: Annie Ropeik / The Maine Monitor"
 featured: false
 breaking: false
 tags:
