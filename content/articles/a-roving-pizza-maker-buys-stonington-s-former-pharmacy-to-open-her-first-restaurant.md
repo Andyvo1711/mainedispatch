@@ -8,7 +8,7 @@ category: "food-culture"
 location: "ellsworth"
 region: "downeast"
 image: "/images/news/a-roving-pizza-maker-buys-stonington-s-former-pharmacy-to-open-her-first-restaurant.jpg"
-imageCaption: "Stonington harbor. Photo: ALAN SCHMIERER / Wikimedia Commons (CC0)"
+imageCaption: "A wood-fired pizza from Hearth and Soul Oven. Photo: Courtesy of Janet Marciniec, via Bangor Daily News"
 featured: false
 breaking: false
 tags:
