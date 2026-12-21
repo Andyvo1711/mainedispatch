@@ -7,7 +7,7 @@ author: "Maine Dispatch Staff"
 category: "beauty-wellness"
 region: "statewide"
 image: "/images/news/eating-through-stress-seven-foods-that-support-a-calmer-mind.jpg"
-imageCaption: "Photo: Jacek Halicki / Wikimedia Commons (CC BY-SA 4.0)"
+imageCaption: "Dark chocolate and raspberries. Photo: Lisa Fotios / Pexels"
 featured: false
 breaking: false
 tags:
