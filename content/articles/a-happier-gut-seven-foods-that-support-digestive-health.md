@@ -7,7 +7,7 @@ author: "Maine Dispatch Staff"
 category: "beauty-wellness"
 region: "statewide"
 image: "/images/news/a-happier-gut-seven-foods-that-support-digestive-health.jpg"
-imageCaption: "Photo: Personal Creations / Wikimedia Commons (CC BY 2.0)"
+imageCaption: "A jar of beans and lentils beside dried oranges. Photo: Eiliv Aceron / Pexels"
 featured: false
 breaking: false
 tags:
