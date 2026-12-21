@@ -7,7 +7,7 @@ author: "Maine Dispatch Staff"
 category: "beauty-wellness"
 region: "statewide"
 image: "/images/news/heart-healthy-eating-maine-style-wild-blueberries-cold-water-fish-and-more.jpg"
-imageCaption: "Photo: Lee Coursey / Wikimedia Commons (CC BY 2.0)"
+imageCaption: "Wild blueberries. Photo: Peter Law / Pexels"
 featured: false
 breaking: false
 tags:
