@@ -8,7 +8,7 @@ category: "coast"
 location: "belfast"
 region: "midcoast"
 image: "/images/news/midcoast-couple-creates-corker-a-lobstering-board-game-inspired-by-penobscot-bay.jpg"
-imageCaption: "Photo: Mshuang2 / Wikimedia Commons (CC0)"
+imageCaption: "Greg Birgfeld and Cindy Wren admire the first copy of Corker. Photo: Parker Garlough / BDN"
 featured: false
 breaking: false
 tags:
