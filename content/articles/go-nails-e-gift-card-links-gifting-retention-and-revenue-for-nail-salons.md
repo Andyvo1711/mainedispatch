@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Links Gifting, Retention and Revenue for Nail Salon
 slug: "go-nails-e-gift-card-links-gifting-retention-and-revenue-for-nail-salons"
 excerpt: "A digital gift card connects what salons care about: money coming in, customers coming back and new people discovering the business."
 category: "business"
-date: "2026-11-23"
+date: "2026-03-05"
 image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
