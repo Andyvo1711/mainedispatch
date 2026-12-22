@@ -16,6 +16,8 @@ A present that does both is useful when someone appears to want nothing.
 
 The Go Nails E-Gift Card, digital and designed for nail salons, links the two.
 
+Mid-year is a good moment to look ahead to the holidays, before the shopping lists, gatherings and deadlines begin to pile up.
+
 ## Celebrate
 
 Mark Christmas, New Year, a birthday, an anniversary or a thank you with something they can enjoy.
